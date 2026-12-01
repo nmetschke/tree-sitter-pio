@@ -57,7 +57,7 @@ jobs:
       #   with:
       #     test-rust: true
       - name: Parse sample files
-        uses: tree-sitter/parse-action@v4
+        uses: tree-sitter/parse-action@v5
         id: parse-files
         with:
           files: test/pico-examples/**

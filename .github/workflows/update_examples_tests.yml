@@ -34,7 +34,7 @@ jobs:
           find resources/pico-examples/ -name "*.pio" -exec cp {} test/pico-examples/ \;
 
       - name: Parse examples
-        uses: tree-sitter/parse-action@v4
+        uses: tree-sitter/parse-action@v5
         with:
           files: test/pico-examples/*
 
