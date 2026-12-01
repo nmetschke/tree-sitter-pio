@@ -1,9 +1,13 @@
 { lib, buildGrammar }:
+let
+  cargoToml = fromTOML (builtins.readFile ./Cargo.toml);
+in
 buildGrammar {
   language = "pio";
-  version = "0.2.1";
+  inherit (cargoToml.package) version;
   src = lib.sources.cleanSource ./.;
   meta = {
+    homepage = "https://github.com/nmetschke/tree-sitter-pio";
     license = lib.licenses.mit;
   };
 }
